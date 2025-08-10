@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacked Page</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00FF00;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-size: 20px;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .matrix {
+            font-size: 32px;
+            line-height: 40px;
+            color: #00FF00;
+            text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00, 0 0 20px #00FF00, 0 0 40px #00FF00, 0 0 80px #00FF00;
+        }
+
+        .matrix span {
+            display: inline-block;
+            animation: fall 5s infinite linear;
+        }
+
+        .matrix span:nth-child(odd) {
+            animation-duration: 4s;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-100vh);
+            }
+            100% {
+                transform: translateY(100vh);
+            }
+        }
+
+        .header {
+            color: red;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .footer {
+            color: red;
+            font-size: 18px;
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .byline {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            HACKED BY GUARD SECURITY <br> 
+            <span style="color: yellow;">WE NEVER FORGET</span>
+        </div>
+
+        <div class="matrix">
+            <span>- Kelasmu penuh topeng, bukan teman sejati.</span><br>
+            <span>- Tersakiti bukan karena lemah, tapi karena terlalu tulus.</span><br>
+            <span>- Di balik senyum kelas, tersimpan tikaman tajam.</span><br>
+            <span>- Aku belajar bukan untuk nilai, tapi untuk balas dendam.</span><br>
+            <span>- Guru bisa ajar pelajaran, tapi tidak bisa ajar rasa dikhianati.</span><br>
+            <span>- Dunia tidak butuh siswa pintar, tapi hati yang benar.</span><br>
+            <span>- Ketika kelas jadi panggung drama, aku memilih jadi penulis akhir cerita.</span><br>
+            <span>- Kalian tertawa saat aku jatuh, ingat... hacker tak lupa.</span><br>
+            <span>- Sistem ini busuk, dan kami hanya cermin-nya.</span><br>
+            <span>- Kami bukan penjahat, kami adalah jawaban dari kejahatan.</span><br>
+        </div>
+
+        <div class="footer">
+            INI BARU AWALNYA - SEMUA AKAN DIBASMI <br>
+            <span class="byline">by HASAN X ATACKER</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const matrix = document.querySelector('.matrix');
+            const text = matrix.innerText;
+            matrix.innerHTML = '';  // Clear the text to rebuild it
+
+            // Split text into spans for each line
+            text.split('\n').forEach(line => {
+                const span = document.createElement('span');
+                span.textContent = line;
+                matrix.appendChild(span);
+                matrix.appendChild(document.createElement('br'));
+            });
+        });
+    </script>
+</body>
+</html>
